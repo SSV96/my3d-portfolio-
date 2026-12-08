@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,48692,a=>{"use strict";a.i(78262);var b=a.i(72631),c=a.i(23494),d=a.i(48630),e=a.i(30935);a.S([c,"BallCanvas,f",0,d,"ComputersCanvas,f",0,b,"EarthCanvas,f",0,e,"StarsCanvas,default"])},64610,function(a){a.n(a.i(48692))}]);

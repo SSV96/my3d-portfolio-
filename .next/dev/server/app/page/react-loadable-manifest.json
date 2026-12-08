@@ -1,0 +1,14 @@
+{
+  "[project]/src/components/canvas/index.ts [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/canvas/index.ts [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_components_canvas_index_ts_11ihu1y0m5q-_._.js"
+    ]
+  },
+  "[project]/src/components/canvas/Stars.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/canvas/Stars.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_components_canvas_Stars_tsx_1-q0lwybh00oc._.js"
+    ]
+  }
+}
